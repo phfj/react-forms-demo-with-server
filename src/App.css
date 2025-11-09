@@ -1,0 +1,36 @@
+*{
+  box-sizing: border-box;
+}
+
+.form-container {
+  max-width: 300px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Arial;
+}
+
+p{
+  margin: 25px 0 0 0;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #0056b3;
+}
